@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .yellow {
+            color: rgb(229, 255, 0);
+        }
+
+        h1 {
+            color: red;
+        }
+
+        .green {
+            color: green;
+        }
+
+        .purple {
+            color: purple;
+        }
+
+        /* attribute selector */
+
+        [data-x="a"] {
+            color: cyan;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1 class="yellow green purple">css specificity</h1>
+    </div>
+
+    <h2 data-x="a">The Cascade Algorithm</h1>
+        <p>CSS stands for Cascading Stylesheets. The cascade is the algorithm for solving conflicts where multiple CSS
+            rules apply to an HTML element. It's the reason that the text of the button styled with the above CSS will
+            be purple.
+
+            Understanding the cascade algorithm helps you understand how the browser resolves conflicts like this. The
+            cascade algorithm has 4 distinct stages.</p>
+
+        inline > ID > class > element > universal
+</body>
+
+</html>

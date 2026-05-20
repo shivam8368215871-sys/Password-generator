@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>variables</title>
+
+    <style>
+
+        :root{
+            --colour:blue;
+            --secondColour: rgb(0, 191, 255);
+        }
+
+        .box {
+            background-color: var(--colour);
+        }
+
+        .container {
+            background-color: var(--secondColour);
+        }
+        ul li {
+            list-style: none;
+            display: flex;
+        }
+
+        ul{
+            display: flex;
+            padding: 20px;
+            margin: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa omnis dignissimos aut expedita harum magnam?
+        Reiciendis harum totam eveniet voluptatem unde esse.
+
+    </div>
+</body>
+
+</html>

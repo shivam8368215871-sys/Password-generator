@@ -1,0 +1,12 @@
+{
+    "name": "shivam",
+    "age": 20,
+    "city": "delhi",
+    "country": "india",
+    "items": ["laptop", "mobile", "tablet"],
+    "my_dict": {
+        "mark": "44",
+        "date": "4-06-2024",
+        "key3": "value3"
+    }
+}
